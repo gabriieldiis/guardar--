@@ -1,0 +1,56 @@
+comprar dominio
+
+todo css precisa ser gerado por scss não css, por favor
+
+quero que quando na home o usuário passe da primeira dobra o terminal com uma animação suma e vá para o campo ali do lado mostrando para o usuário que ele pode voltar a exibir ele quando quiser o terminal já está com a função de ser movimentado mas quero que o componente todo se for clicado pode ser movido
+
+modelo - gabi 
+mundo spiral - rodrigo
+
+criamos uma página só para vídeos 
+
+marca própria pode matar pq isso que são os conteúdos ilustrativos. 
+
+Fluxos de compra Protótipo do fluxo de compra -> essa será a parte que focaremos apenas em UX e UI
+
+o gerador de news é um coisa e o processador de imagens é outra devemos dividir esses dois tópicos
+
+informar que na tela de Telas que o cliente não vê sempre é pensada pesquisada com o usuário e valido com o mesmo para melhorar a experiencia do dia a dia no processo e feitos também pensando no comportamento facilidade para novos usuários e economia de tempo no dia a dia por isso eu tenho um braço mto importante com automações <- como eu não posso mostrar as telas tenho que dar uma satisfação possivel cliente ou recrutador. 
+
+
+e especificar melhor o que fiz em cada processo tela dessa de forma simples. 
+
+
+
+
+[pegar prints e videos] somar com uma subpágina que mostra os meus banners no site. 
+
+
+xsports preciso colocar os prints e colocar todos os comerciais lá vou enviar os comercias certos para o projeto
+
+
+Do feed ao ponto de venda
+
+explicar que muitos dos stories e posts que fazemos da kalunga são pedidos pelos forncedores que pagam um midia kit < - verificar se vale a pena dizer isso ainda estou em dúvida
+
+
+quando abrimos os stories não exibe eles completos a imagem está cortando.
+
+acertar a visualização
+
+
+pegar prints da doce afeto e do sergio janikian 
+
+
+
+
+Design, código e vídeo > remover splidejs é biblioteca não linguagem
+
+edição de vídeo adicionar capcut 
+
+(11) 96456-2656 colocar o simbolo do whatsapp e o link para entrar em contato comigo direto já com uma mensagem. 
+
+
+
+-----
+depois de tudo isso validado, quero montar uma página com meus preços bem direto sem enrrolação direto ao ponto mesmo, deixar claro que tudo com uma boa conversa é negociavel e eu não mordo não dependendo da minha demanda e agenda podemos fazer parceiria e sermos bons amigos.
